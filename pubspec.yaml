@@ -1,0 +1,25 @@
+name: geo_entities_app
+description: Complete Geographic Entities Flutter App
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  google_maps_flutter: ^2.5.0
+  http: ^1.1.0
+  geolocator: ^10.1.0
+  image_picker: ^1.0.4
+  permission_handler: ^11.0.1
+  cached_network_image: ^3.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
